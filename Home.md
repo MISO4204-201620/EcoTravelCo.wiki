@@ -1,3 +1,5 @@
-Welcome to the EcoTravelCo wiki!
+# Welcome to the **EcoTravelCo** wiki!
 
 This is the principal page
+
+
