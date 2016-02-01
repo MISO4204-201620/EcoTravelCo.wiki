@@ -26,7 +26,7 @@ Nuestro proyecto es **EcoTravelCo**
 |Rol     | Lider de grupo
 |Responsabilidades     | ----
 
-|![](https://drive.google.com/open?id=0B9pVAKGiazuJTFA5T0hDU2ZrRVk)  | Jorge David Runza Gualdron
+|![Foto Jorge](https://drive.google.com/open?id=0B9pVAKGiazuJTFA5T0hDU2ZrRVk)| Jorge David Runza Gualdron
 |------- | -------------
 |Biografía    | Ingeniero de Sistemas, con experiencia en desarrollo de software orientado a la integración de sistemas, manejo y configuración de CRM, arquitecturas J2EE, tecnologías SOA y conocimientos en la metodología BPM. Certificado como analista de negocios y Consultor para la herramienta CRM Siebel. Enfocado a organizaciones de Telecomunicaciones y Sector Financiero.
 |Rol     |  Líder de desarrollo de productos.
