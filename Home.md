@@ -18,8 +18,7 @@ Somos el grupo **ECOFACTORY**
 
 Nuestro proyecto es **EcoTravelCo**
 
-![](https://mega.nz/#!gIYGmDbI!fuowz9bQ81k9E4VziFA28EB7_VHil1cYff8pvScRPdQ)
- 
+![](http://i63.tinypic.com/s30swp.jpg) 
 ## **Integrantes**
 
 |Foto  | Diego Fernando Ruiz Sanchez
