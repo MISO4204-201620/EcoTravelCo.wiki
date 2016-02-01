@@ -7,7 +7,7 @@
 * [Integrantes] (#Integrantes)
 * [Presentación de la familia de productos] (#Presentación de la familia de productos)
 * [Metodología de desarrollo] (#Metodología de desarrollo)
-* [[Calendario de actividades](Calendario de actividades)] (#Calendario de actividades)
+* [Calendario de actividades] (#Calendario de actividades)
 
 
 
@@ -31,3 +31,4 @@ La metodología que usaremos es SCRUM.
 
 ## **Calendario de actividades**
 
+# Calendario de actividades
