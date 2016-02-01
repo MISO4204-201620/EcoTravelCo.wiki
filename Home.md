@@ -2,13 +2,12 @@
 
 # **Tabla de contenidos**
 
-* [Nombre del grupo] (#Nombre-del-grupo)
-* [Nombre del proyecto] (#Nombre del proyecto)
-* [Integrantes] (#Integrantes)
-* [Presentación de la familia de productos] (#Presentación de la familia de productos)
-* [Metodología de desarrollo] (#Metodología de desarrollo)
+* [Nombre del grupo] (#nombre-del-grupo)
+* [Nombre del proyecto] (#nombre-del-proyecto)
+* [Integrantes] (#integrantes)
+* [Presentación de la familia de productos] (#presentación-de-la-familia-de-productos)
+* [Metodología de desarrollo] (#metodología-de-desarrollo)
 * [Calendario de actividades] (#calendario-de-actividades)
-
 
 
 ## **Nombre del grupo**
@@ -21,6 +20,8 @@ Nuestro proyecto es **EcoTravelCo**
  
 ## **Integrantes**
 
+
+
 ## **Nombre, foto, biografía, rol, responsabilidades**
 
 ## **Presentación de la familia de productos**
@@ -30,5 +31,3 @@ Nuestro proyecto es **EcoTravelCo**
 La metodología que usaremos es SCRUM.
 
 ## **Calendario de actividades**
-
-# Calendario de actividades
