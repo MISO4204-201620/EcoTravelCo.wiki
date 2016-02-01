@@ -9,7 +9,7 @@
 * [Metodología de desarrollo] (#metodología-de-desarrollo)
 * [Calendario de actividades] (#calendario-de-actividades)
 
-
+![](http://saru.com.co/images/CristianHuertas.JPG)
 ## **Nombre del grupo**
 
 Somos el grupo **ECOFACTORY**
