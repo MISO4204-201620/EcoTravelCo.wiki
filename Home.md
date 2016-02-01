@@ -7,7 +7,8 @@
 * [Integrantes] (#Integrantes)
 * [Presentación de la familia de productos] (#Presentación de la familia de productos)
 * [Metodología de desarrollo] (#Metodología de desarrollo)
-* [Calendario de actividades] (#Calendario de actividades)
+* [[Calendario de actividades](Calendario de actividades)] (#Calendario de actividades)
+
 
 
 ## **Nombre del grupo**
