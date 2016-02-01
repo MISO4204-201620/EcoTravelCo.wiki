@@ -17,6 +17,8 @@ Somos el grupo **ECOFACTORY**
 ## **Nombre del proyecto**
 
 Nuestro proyecto es **EcoTravelCo**
+
+![](https://mega.nz/#!gIYGmDbI!fuowz9bQ81k9E4VziFA28EB7_VHil1cYff8pvScRPdQ)
  
 ## **Integrantes**
 
@@ -43,8 +45,6 @@ Nuestro proyecto es **EcoTravelCo**
 |Biografía    | Ingeniero de sistemas
 |Rol     | Lider de grupo
 |Responsabilidades     | ----
-
-## **Nombre, foto, biografía, rol, responsabilidades**
 
 ## **Presentación de la familia de productos**
 
