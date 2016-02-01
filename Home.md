@@ -18,7 +18,6 @@ Somos el grupo **ECOFACTORY**
 
 Nuestro proyecto es **EcoTravelCo**
 
-![](http://i63.tinypic.com/s30swp.jpg) 
 ## **Integrantes**
 
 |Foto  | Diego Fernando Ruiz Sanchez
@@ -27,13 +26,13 @@ Nuestro proyecto es **EcoTravelCo**
 |Rol     | Lider de grupo
 |Responsabilidades     | ----
 
-|![](https://mega.nz/#!gIYGmDbI!fuowz9bQ81k9E4VziFA28EB7_VHil1cYff8pvScRPdQ)| Jorge David Runza Gualdron
+|![](http://i63.tinypic.com/avg211.jpg)| Jorge David Runza Gualdron
 |------- | -------------
 |Biografía    | Ingeniero de Sistemas, con experiencia en desarrollo de software orientado a la integración de sistemas, manejo y configuración de CRM, arquitecturas J2EE, tecnologías SOA y conocimientos en la metodología BPM. Certificado como analista de negocios y Consultor para la herramienta CRM Siebel. Enfocado a organizaciones de Telecomunicaciones y Sector Financiero.
 |Rol     |  Líder de desarrollo de productos.|
 |Responsabilidades | * Lidera las actividades del proceso de definición, configuración y derivación de un producto. * Supervisa la correcta re utilización de artefactos de la línea. * Identifica problemas en la reutilización de artefactos. * Apoya al equipo con dudas técnicas y funcionales sobre la reutilización de artefactos. * Retroalimenta en la modificación o creación de activos. |
 
-|Foto  | Cristian Camilo Huertas Segura
+|![](http://i65.tinypic.com/2939b3t.jpg)  | Cristian Camilo Huertas Segura
 |------- | -------------
 |Biografía    | Soy Ingeniero de Sistemas egresado de la Escuela Colombiana de Ingeniería Julio Garavito. Tengo tres años de experiencia profesional en los cuales he trabajado sobre la plataforma AS400 con el lenguaje de programación RPG; actualmente trabajo en Multibanca Colpatria desempeñando el cargo de Ingeniero I, el cual consiste en dar soporte, diseñar y desarrollar sobre las aplicaciones que tengo a cargo.  
 |Rol     | Líder de la administración de la configuración
