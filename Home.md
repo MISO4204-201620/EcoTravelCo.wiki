@@ -26,7 +26,7 @@ Nuestro proyecto es **EcoTravelCo**
 
 ## **Presentación de la familia de productos**
 
-## **Metodología de desarrollo **
+## **Metodología de desarrollo**
 
 La metodología que usaremos es SCRUM.
 
