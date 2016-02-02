@@ -71,10 +71,11 @@ La metodología que usaremos es SCRUM.
 |------- | ------------- | -------
 |        |
 | Product BackLog | Inception | 1, 2
-| Diseño de la arquitectura | | 3 
+| Diseño de la arquitectura | Inception  | 3 
 | Sprint 1 | Construcción | 4,5,6
-| Sprint 2 || 7,8,9 
-| Sprint 3 || 10,12,13,14 
+| Sprint 2 | Construcción | 7,8,9 
+| Sprint 3 | Construcción | 10,12,13,14 
 
 ## **Sección de entregables**
 
+Próximamente ...
