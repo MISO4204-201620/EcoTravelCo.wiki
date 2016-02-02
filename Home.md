@@ -4,7 +4,7 @@
 
 * [Nombre del grupo] (#nombre-del-grupo)
 * [Nombre del proyecto] (#nombre-del-proyecto)
-* [¿Quiénes somos?] (#¿Quiénes-somos?)
+* [¿Quiénes somos?] (#¿quiénes-somos?)
 * [Presentación de la familia de productos] (#presentación-de-la-familia-de-productos)
 * [Metodología de desarrollo] (#metodología-de-desarrollo)
 * [Calendario de actividades] (#calendario-de-actividades)
@@ -20,7 +20,7 @@ Nuestro proyecto es **EcoTravelCo**
 
 ## **¿Quiénes somos?**
 
-Somos un equipo que se caracteriza por su trabajo en grupo, compromiso e interés por el desarrollo de software y nuestros **integrantes **son:
+Somos un equipo que se caracteriza por su trabajo en grupo, compromiso e interés por el desarrollo de software y nuestros **integrantes** son:
 
 |![](http://saru.com.co/images/DiegoRuiz.jpg)  | Diego Fernando Ruiz Sánchez
 |------- | -------------
