@@ -53,7 +53,7 @@ Somos un equipo que se caracteriza por su trabajo en grupo, compromiso e interé
 
 |Foto  | Samuel Eduardo Jiménez
 |------- | -------------
-|Biografía    | Ingeniero de sistemas
+|Biografía    | Desarrollador de software con 10 años de experiencia general, 5 como arquitecto de soluciones basadas en nube pensadas para elasticidad. Interesado por tecnologías que apoyen el desarrollo de software, programación funcional, inteligencia artificial.
 |Rol     | **Líder de la Arquitectura**
 |Responsabilidades     | 1. Producir una arquitectura de la línea de calidad superior que corresponda con el alcance definido y que tenga en cuenta no solo los requerimientos funcionales sino los atributos de calidad del producto
 || 2.Usar totalmente las capacidades y habilidades de los miembros del grupo
