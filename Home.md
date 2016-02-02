@@ -9,7 +9,6 @@
 * [Metodología de desarrollo] (#metodología-de-desarrollo)
 * [Calendario de actividades] (#calendario-de-actividades)
 
-![](http://saru.com.co/images/CristianHuertas.JPG)
 ## **Nombre del grupo**
 
 Somos el grupo **ECOFACTORY**
@@ -22,9 +21,9 @@ Nuestro proyecto es **EcoTravelCo**
 
 |Foto  | Diego Fernando Ruiz Sanchez
 |------- | -------------
-|Biografía    | Ingeniero de sistemas
+|Biografía    | Soy Ingeniero de Sistemas egresado de la Universidad Católica de Colombia, y 2 años de experiencia y conocimiento en análisis, desarrollo, implementación y mantenimiento de sistemas de información. Especialidades arquitecturas J2EE, HTML5, Javascript con frameworks como AngularJS y NodeJS. Tengo 24 años, ademas del mundo de software apasionado por la fotografía y cocina.
 |Rol     | Lider de grupo
-|Responsabilidades     | ----
+|Responsabilidades     | 
 
 |![](http://i63.tinypic.com/avg211.jpg)| Jorge David Runza Gualdron
 |------- | -------------
