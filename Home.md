@@ -18,7 +18,7 @@ Somos el grupo **ECOFACTORY**
 
 Nuestro proyecto es **EcoTravelCo**
 
-http://saru.com.co/images/EcoTravel.png
+![](http://saru.com.co/images/EcoTravel.png)
 
 ## **¿Quiénes somos?**
 
