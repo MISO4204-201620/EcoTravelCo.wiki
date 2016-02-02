@@ -67,5 +67,12 @@ La metodología que usaremos es SCRUM.
 
 ## **Calendario de actividades**
 
+|	|Etapa|	Semana|
+|Product BackLog	|Inception|1, 2|
+|Diseño de la arquitectura|3|
+|Sprint 1|Construccion|	4,5,6|
+|Sprint 2|7,8,9|
+|Sprint 3|10,12,13,14|
+
 ## **Sección de entregables**
 
