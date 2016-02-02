@@ -4,7 +4,7 @@
 
 * [Nombre del grupo] (#nombre-del-grupo)
 * [Nombre del proyecto] (#nombre-del-proyecto)
-* [¿Quiénes somos?] (#¿quiénes-somos?)
+* [¿Quiénes somos?] (#quiénes-somos)
 * [Presentación de la familia de productos] (#presentación-de-la-familia-de-productos)
 * [Metodología de desarrollo] (#metodología-de-desarrollo)
 * [Calendario de actividades] (#calendario-de-actividades)
