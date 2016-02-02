@@ -44,7 +44,9 @@ Nuestro proyecto es **EcoTravelCo**
 |------- | -------------
 |Biografía    | Soy Ingeniero de Sistemas egresado de la Escuela Colombiana de Ingeniería Julio Garavito. Tengo tres años de experiencia profesional en los cuales he trabajado sobre la plataforma AS400 con el lenguaje de programación RPG; actualmente trabajo en Multibanca Colpatria desempeñando el cargo de Ingeniero I, el cual consiste en dar soporte, diseñar y desarrollar sobre las aplicaciones que tengo a cargo.  
 |Rol     | Líder de la administración de la configuración
-|Responsabilidades     | ----
+|Responsabilidades     |1. Velar porque el grupo tenga las herramientas y los métodos adecuados para realizar su trabajo
+|| 2. Velar porque ningún cambio no autorizado es realizado sobre productos “congelados”
+|| 3. Liderar que los riesgos y los problemas sean registrados en la página del grupo y que se les haga seguimiento
 
 |Foto  | Samuel Eduardo Jimenez
 |------- | -------------
