@@ -22,7 +22,7 @@ Nuestro proyecto es **EcoTravelCo**
 |![](http://saru.com.co/images/DiegoRuiz.jpg)  | Diego Fernando Ruiz Sánchez
 |------- | -------------
 |Biografía    | Soy Ingeniero de Sistemas egresado de la Universidad Católica de Colombia, 2 años de experiencia y conocimiento en análisis, desarrollo, implementación y mantenimiento de sistemas de información. Especialidades arquitecturas J2EE, HTML5, Javascript con frameworks como AngularJS y NodeJS. Tengo 24 años, ademas del mundo de software apasionado por la fotografía y cocina.
-|Rol     | Lider de grupo
+|Rol     | Líder de grupo
 |Responsabilidades     | 1. Construir y mantener un equipo efectivo (eficiente y feliz)
 || 2. Motivar los miembros del equipo para que trabajen de manera entusiasta y dedicada en el proyecto
 || 3. Resolver los conflictos del grupo
@@ -51,8 +51,10 @@ Nuestro proyecto es **EcoTravelCo**
 |Foto  | Samuel Eduardo Jimenez
 |------- | -------------
 |Biografía    | Ingeniero de sistemas
-|Rol     | Lider de grupo
-|Responsabilidades     | ----
+|Rol     | Líder de la Arquitectura
+|Responsabilidades     | 1. Producir una arquitectura de la línea de calidad superior que corresponda con el alcance definido y que tenga en cuenta no solo los requerimientos funcionales sino los atributos de calidad del producto
+|| 2.Usar totalmente las capacidades y habilidades de los miembros del grupo
+|| 3.Definir el o los esquemas de realización de la variabilidad apropiados para cada activo de la línea
 
 ## **Presentación de la familia de productos**
 
