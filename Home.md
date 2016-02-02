@@ -18,7 +18,7 @@ Somos el grupo **ECOFACTORY**
 
 Nuestro proyecto es **EcoTravelCo**
 
-![](http://saru.com.co/images/EcoTravel.png)
+
 
 ## **¿Quiénes somos?**
 
@@ -53,7 +53,7 @@ Somos un equipo que se caracteriza por su trabajo en grupo, compromiso e interé
 || 2. Velar porque ningún cambio no autorizado es realizado sobre productos “congelados”
 || 3. Liderar que los riesgos y los problemas sean registrados en la página del grupo y que se les haga seguimiento
 
-|Foto  | Samuel Eduardo Jiménez
+|![](http://saru.com.co/images/samuel.png)  | Samuel Eduardo Jiménez
 |------- | -------------
 |Biografía    | Desarrollador de software con 10 años de experiencia general, 5 como arquitecto de soluciones basadas en nube pensadas para elasticidad. Interesado por tecnologías que apoyen el desarrollo de software, programación funcional, inteligencia artificial.
 |Rol     | **Líder de la Arquitectura**
