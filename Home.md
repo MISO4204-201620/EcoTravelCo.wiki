@@ -18,11 +18,13 @@ Somos el grupo **ECOFACTORY**
 
 Nuestro proyecto es **EcoTravelCo**
 
+http://saru.com.co/images/EcoTravel.png
+
 ## **¿Quiénes somos?**
 
 Somos un equipo que se caracteriza por su trabajo en grupo, compromiso e interés por el desarrollo de software y nuestros **integrantes** son:
 
-|![](http://saru.com.co/images/DiegoRuiz.jpg)  | Diego Fernando Ruiz Sánchez
+|![](http://saru.com.co/images/DiegoRuiz.jpg)  | Diego Fernando Ruiz Sánchez 
 |------- | -------------
 |Biografía    | Soy Ingeniero de Sistemas egresado de la Universidad Católica de Colombia, 2 años de experiencia y conocimiento en análisis, desarrollo, implementación y mantenimiento de sistemas de información. Especialidades arquitecturas J2EE, HTML5, Javascript con frameworks como AngularJS y NodeJS. Tengo 24 años, ademas del mundo de software apasionado por la fotografía y cocina.
 |Rol     | **Líder de grupo**
