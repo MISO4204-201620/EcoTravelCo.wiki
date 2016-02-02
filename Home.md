@@ -23,13 +23,22 @@ Nuestro proyecto es **EcoTravelCo**
 |------- | -------------
 |Biografía    | Soy Ingeniero de Sistemas egresado de la Universidad Católica de Colombia, 2 años de experiencia y conocimiento en análisis, desarrollo, implementación y mantenimiento de sistemas de información. Especialidades arquitecturas J2EE, HTML5, Javascript con frameworks como AngularJS y NodeJS. Tengo 24 años, ademas del mundo de software apasionado por la fotografía y cocina.
 |Rol     | Lider de grupo
-|Responsabilidades     | 
+|Responsabilidades     | 1. Construir y mantener un equipo efectivo (eficiente y feliz)
+|| 2. Motivar los miembros del equipo para que trabajen de manera entusiasta y dedicada en el proyecto
+|| 3. Resolver los conflictos del grupo
+|| 4. Mantener informado al instructor sobre el progreso en el proyecto
+|| 5. Ser un facilitador efectivo en las reuniones de grupo del proyecto
+|| 6. Liderar la planeación y el seguimiento del proyecto
 
 |![](http://saru.com.co/images/JorgeRunza.jpg)| Jorge David Runza Gualdron
 |------- | -------------
 |Biografía    | Ingeniero de Sistemas, con experiencia en desarrollo de software orientado a la integración de sistemas, manejo y configuración de CRM, arquitecturas J2EE, tecnologías SOA y conocimientos en la metodología BPM. Certificado como analista de negocios y Consultor para la herramienta CRM Siebel. Enfocado a organizaciones de Telecomunicaciones y Sector Financiero.
 |Rol     |  Líder de desarrollo de productos.|
-|Responsabilidades | * Lidera las actividades del proceso de definición, configuración y derivación de un producto. * Supervisa la correcta re utilización de artefactos de la línea. * Identifica problemas en la reutilización de artefactos. * Apoya al equipo con dudas técnicas y funcionales sobre la reutilización de artefactos. * Retroalimenta en la modificación o creación de activos. |
+|Responsabilidades | 1. Lidera las actividades del proceso de definición, configuración y derivación de un producto.
+|| 2. Supervisa la correcta re utilización de artefactos de la línea.
+|| 3. Identifica problemas en la reutilización de artefactos.
+|| 4. Apoya al equipo con dudas técnicas y funcionales sobre la reutilización de artefactos.
+|| 5. Retroalimenta en la modificación o creación de activos.|
 
 |![](http://saru.com.co/images/CristianHuertas.JPG)| Cristian Camilo Huertas Segura
 |------- | -------------
