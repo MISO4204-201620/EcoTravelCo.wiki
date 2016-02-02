@@ -8,6 +8,7 @@
 * [Presentación de la familia de productos] (#presentación-de-la-familia-de-productos)
 * [Metodología de desarrollo] (#metodología-de-desarrollo)
 * [Calendario de actividades] (#calendario-de-actividades)
+* [Sección de entregables] (#Sección-de-entregables)
 
 ## **Nombre del grupo**
 
@@ -63,3 +64,6 @@ Nuestro proyecto es **EcoTravelCo**
 La metodología que usaremos es SCRUM.
 
 ## **Calendario de actividades**
+
+## **Sección de entregables**
+
