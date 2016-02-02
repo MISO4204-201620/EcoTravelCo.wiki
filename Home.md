@@ -63,6 +63,12 @@ Somos un equipo que se caracteriza por su trabajo en grupo, compromiso e interé
 
 ## **Presentación de la familia de productos**
 
+_Propuesta 1 –_ **Paquetes recomendados por Ubicación**
+Funcionalidad que le permitirá al usuario conocer los mejores paquetes que se encuentren cerca de su ubicación. Busca Potenciar el uso de la pagina principal del sitio gracias a una sugerencia generada por el aplicativo.
+
+_Propuesta 2 –_ **Como llegar al destino**
+Funcionalidad que le permitirá al usuario conocer la ruta a su destino y el tiempo en que tardara en llegar a su destino por medios como Automóvil, bus o caminando. Ayuda al usuario a decidir si contratar un servicio de transporte o planear el viaje por carretera.
+
 ## **Metodología de desarrollo**
 
 La metodología que usaremos es SCRUM.
