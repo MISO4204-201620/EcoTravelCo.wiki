@@ -65,6 +65,16 @@ Somos un equipo que se caracteriza por su trabajo en grupo, compromiso e interé
 
 La metodología que usaremos es SCRUM.
 
+Los roles están definidos de la siguiente manera:
+
+|Product Owner | Carlos Parra
+|------- | ----
+| ScrumMaster | Diego
+| ----- | ----
+| Development Team | Cristian
+| Development Team |Samuel
+| Development Team | Jorge
+
 ## **Calendario de actividades**
 
 |  | Etapa | Semana
