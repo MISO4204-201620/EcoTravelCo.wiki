@@ -48,7 +48,7 @@ Nuestro proyecto es **EcoTravelCo**
 || 2. Velar porque ningún cambio no autorizado es realizado sobre productos “congelados”
 || 3. Liderar que los riesgos y los problemas sean registrados en la página del grupo y que se les haga seguimiento
 
-|Foto  | Samuel Eduardo Jimenez
+|Foto  | Samuel Eduardo Jiménez
 |------- | -------------
 |Biografía    | Ingeniero de sistemas
 |Rol     | Líder de la Arquitectura
