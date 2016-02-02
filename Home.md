@@ -22,7 +22,7 @@ Nuestro proyecto es **EcoTravelCo**
 |![](http://saru.com.co/images/DiegoRuiz.jpg)  | Diego Fernando Ruiz Sánchez
 |------- | -------------
 |Biografía    | Soy Ingeniero de Sistemas egresado de la Universidad Católica de Colombia, 2 años de experiencia y conocimiento en análisis, desarrollo, implementación y mantenimiento de sistemas de información. Especialidades arquitecturas J2EE, HTML5, Javascript con frameworks como AngularJS y NodeJS. Tengo 24 años, ademas del mundo de software apasionado por la fotografía y cocina.
-|Rol     | Líder de grupo
+|Rol     | **Líder de grupo**
 |Responsabilidades     | 1. Construir y mantener un equipo efectivo (eficiente y feliz)
 || 2. Motivar los miembros del equipo para que trabajen de manera entusiasta y dedicada en el proyecto
 || 3. Resolver los conflictos del grupo
@@ -33,7 +33,7 @@ Nuestro proyecto es **EcoTravelCo**
 |![](http://saru.com.co/images/JorgeRunza.jpg)| Jorge David Runza Gualdron
 |------- | -------------
 |Biografía    | Ingeniero de Sistemas, con experiencia en desarrollo de software orientado a la integración de sistemas, manejo y configuración de CRM, arquitecturas J2EE, tecnologías SOA y conocimientos en la metodología BPM. Certificado como analista de negocios y Consultor para la herramienta CRM Siebel. Enfocado a organizaciones de Telecomunicaciones y Sector Financiero.
-|Rol     |  Líder de desarrollo de productos.|
+|Rol     |  **Líder de desarrollo de productos** |
 |Responsabilidades | 1. Lidera las actividades del proceso de definición, configuración y derivación de un producto.
 || 2. Supervisa la correcta re utilización de artefactos de la línea.
 || 3. Identifica problemas en la reutilización de artefactos.
@@ -43,7 +43,7 @@ Nuestro proyecto es **EcoTravelCo**
 |![](http://saru.com.co/images/CristianHuertas.JPG)| Cristian Camilo Huertas Segura
 |------- | -------------
 |Biografía    | Soy Ingeniero de Sistemas egresado de la Escuela Colombiana de Ingeniería Julio Garavito. Tengo tres años de experiencia profesional en los cuales he trabajado sobre la plataforma AS400 con el lenguaje de programación RPG; actualmente trabajo en Multibanca Colpatria desempeñando el cargo de Ingeniero I, el cual consiste en dar soporte, diseñar y desarrollar sobre las aplicaciones que tengo a cargo.  
-|Rol     | Líder de la administración de la configuración
+|Rol     | **Líder de la administración de la configuración**
 |Responsabilidades     |1. Velar porque el grupo tenga las herramientas y los métodos adecuados para realizar su trabajo
 || 2. Velar porque ningún cambio no autorizado es realizado sobre productos “congelados”
 || 3. Liderar que los riesgos y los problemas sean registrados en la página del grupo y que se les haga seguimiento
@@ -51,7 +51,7 @@ Nuestro proyecto es **EcoTravelCo**
 |Foto  | Samuel Eduardo Jiménez
 |------- | -------------
 |Biografía    | Ingeniero de sistemas
-|Rol     | Líder de la Arquitectura
+|Rol     | **Líder de la Arquitectura**
 |Responsabilidades     | 1. Producir una arquitectura de la línea de calidad superior que corresponda con el alcance definido y que tenga en cuenta no solo los requerimientos funcionales sino los atributos de calidad del producto
 || 2.Usar totalmente las capacidades y habilidades de los miembros del grupo
 || 3.Definir el o los esquemas de realización de la variabilidad apropiados para cada activo de la línea
