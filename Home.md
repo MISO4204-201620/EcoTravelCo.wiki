@@ -69,11 +69,10 @@ Los roles están definidos de la siguiente manera:
 
 |Product Owner | Carlos Parra
 |------- | ----
-| ScrumMaster | Diego
-| ----- | ----
-| Development Team | Cristian
-| Development Team |Samuel
-| Development Team | Jorge
+|ScrumMaster | Diego
+|Development Team | Cristian
+|Development Team | Samuel
+|Development Team | Jorge
 
 ## **Calendario de actividades**
 
