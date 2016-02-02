@@ -69,6 +69,10 @@ Funcionalidad que le permitirá al usuario conocer los mejores paquetes que se e
 _Propuesta 2 –_ **Como llegar al destino**
 Funcionalidad que le permitirá al usuario conocer la ruta a su destino y el tiempo en que tardara en llegar a su destino por medios como Automóvil, bus o caminando. Ayuda al usuario a decidir si contratar un servicio de transporte o planear el viaje por carretera.
 
+**Lean Canvas**
+
+![](http://saru.com.co/images/LeanCanvas.png)
+
 ## **Metodología de desarrollo**
 
 La metodología que usaremos es SCRUM.
