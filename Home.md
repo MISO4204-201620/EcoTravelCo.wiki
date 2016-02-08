@@ -8,7 +8,7 @@
 * [Presentación de la familia de productos] (#presentación-de-la-familia-de-productos)
 * [Metodología de desarrollo] (#metodología-de-desarrollo)
 * [Calendario de actividades] (#calendario-de-actividades)
-* [Sección de entregables] (#Sección-de-entregables)
+* [Sección de entregables] (#sección-de-entregables)
 
 ## **Nombre del grupo**
 
@@ -99,4 +99,7 @@ Los roles están definidos de la siguiente manera:
 
 ## **Sección de entregables**
 
-Próximamente ...
+**_Diagrama de clases_**
+
+
+**_Casos de uso_**
