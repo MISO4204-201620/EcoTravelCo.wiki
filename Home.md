@@ -101,5 +101,8 @@ Los roles están definidos de la siguiente manera:
 
 **_Diagrama de clases_**
 
+![](http://saru.com.co/images/ClassDiagram_EcoTravelCo.png)
 
 **_Casos de uso_**
+
+![](http://saru.com.co/images/UC_EcotravelCo.png)
