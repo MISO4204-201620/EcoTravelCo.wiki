@@ -17,8 +17,16 @@
 
 ## **_Casos de uso kernel y opcional_**
 
+![](http://saru.com.co/images/UC_EcotravelCo_Kernel_Optional.png)
+
 ## **_Matriz de subsistemas_**
+
+![](http://saru.com.co/images/MatrizEcoTravelCo.JPG)
 
 ## **_Diagrama de componente_**
 
+![](http://saru.com.co/images/DiagramaComponentesEcoTravelCo.PNG)
+
 ## **_Diagrama de Despliegue_**
+
+![](http://saru.com.co/images/DiagramaDespliegueEcoTravelCo.png)
