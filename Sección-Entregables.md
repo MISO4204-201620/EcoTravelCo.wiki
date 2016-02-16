@@ -1,4 +1,4 @@
-## **Sección de entregables**
+# **Sección de entregables**
 
 * [Diagrama de clases] (#diagrama-de-clases)
 * [Casos de uso] (#casos-de-uso)
