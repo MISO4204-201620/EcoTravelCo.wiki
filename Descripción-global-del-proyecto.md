@@ -6,7 +6,6 @@
 * [Presentación de la familia de productos] (#presentación-de-la-familia-de-productos)
 * [Metodología de desarrollo] (#metodología-de-desarrollo)
 * [Calendario de actividades] (#calendario-de-actividades)
-* [Sección de entregables] (#sección-de-entregables)
 
 ## **Nombre del grupo**
 
