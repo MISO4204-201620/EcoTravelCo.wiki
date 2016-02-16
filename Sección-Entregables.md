@@ -5,13 +5,13 @@
 * [Casos de uso (kernel y opcional)] (#casos-de-uso-kernel-y-opcional)
 * [Matriz de subsistemas] (#matriz-de-subsistemas)
 * [Diagrama de componentes] (#Diagrama de componentes)
-* [diagrama de despliegue] (#diagrama-de-despliegue)
+* [Diagrama de despliegue] (#diagrama-de-despliegue)
 
-**_Diagrama de clases_**
+## **_Diagrama de clases_**
 
 ![](http://saru.com.co/images/ClassDiagram_EcoTravelCo.png)
 
-**_Casos de uso_**
+## **_Casos de uso_**
 
 ![](http://saru.com.co/images/UC_EcotravelCo.png)
 
