@@ -97,12 +97,3 @@ Los roles están definidos de la siguiente manera:
 | Sprint 2 | Construcción | 7,8,9 
 | Sprint 3 | Construcción | 10,12,13,14 
 
-## **Sección de entregables**
-
-**_Diagrama de clases_**
-
-![](http://saru.com.co/images/ClassDiagram_EcoTravelCo.png)
-
-**_Casos de uso_**
-
-![](http://saru.com.co/images/UC_EcotravelCo.png)
