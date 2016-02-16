@@ -1,3 +1,3 @@
 ## Tabla de contenidos
    * [Descripción global del proyecto](Descripción global del proyecto)
-   * [Sección Entregables](Entregables)
+   * [Sección Entregables](Sección Entregables)
