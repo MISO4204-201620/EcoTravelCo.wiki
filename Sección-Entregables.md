@@ -15,10 +15,10 @@
 
 ![](http://saru.com.co/images/UC_EcotravelCo.png)
 
-**_Casos de uso kernel y opcional_**
+## **_Casos de uso kernel y opcional_**
 
-**_Matriz de subsistemas_**
+## **_Matriz de subsistemas_**
 
-**_Diagrama de componente_**
+## **_Diagrama de componente_**
 
-**_Diagrama de Despliegue_**
+## **_Diagrama de Despliegue_**
