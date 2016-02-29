@@ -1,6 +1,6 @@
 Método|URI|Acción|Parámetros|Cuerpo|Retorno
 :--:|:--:|:--:|:--:|:--:|:--:
-**GET**|/books|Lista los registros de Book (READ)|**@QueryParam page**: página a consultar<br>**@QueryParam maxRecords**: cantidad de registros a consultar<br><br>*Si se omite alguno de estos parámetros se obtiene todos los registros en la base de datos*||Colección de registros de Book y el total de registros en la base de datos en el header X-Total-Count
+**GET**|/cities|Lista los registros de City (READ)|**@QueryParam page**: página a consultar<br>**@QueryParam maxRecords**: cantidad de registros a consultar<br><br>*Si se omite alguno de estos parámetros se obtiene todos los registros en memoria*||Colección de registros de City
 **GET**|/books/*:booksid*|Obtener los atributos de una instancia de Book (READ)|**@PathParam booksid**: Identificador del registro||Atributos de la instancia de Book
 **POST**|/books|Crear una nueva instancia de la entidad Book (CREATE)||Atributos de la instancia de Book a crear|Instancia de Book creada, incluyendo su nuevo ID
 **PUT**|/books/*:booksid*|Actualiza una instancia de la entidad Book (UPDATE)|**@PathParam booksid**: Identificador del registro|Objeto JSON de Book|Instancia de Book actualizada
