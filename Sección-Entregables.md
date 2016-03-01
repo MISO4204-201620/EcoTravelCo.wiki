@@ -30,3 +30,7 @@
 ## **_Diagrama de Despliegue_**
 
 ![](http://saru.com.co/images/DiagramaDespliegueEcoTravelCo.png)
+
+## **_Árbol de variabilidad_**
+
+![](http://i66.tinypic.com/wji0jd.png)
