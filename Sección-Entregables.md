@@ -6,7 +6,7 @@
 * [Matriz de subsistemas] (#matriz-de-subsistemas)
 * [Diagrama de componentes] (#Diagrama de componentes)
 * [Diagrama de despliegue] (#diagrama-de-despliegue)
-* [Árbol de variabilidad] (#arbol-de-variabilidad)
+* [Árbol de variabilidad] (#árbol-de-variabilidad)
 
 ## **_Diagrama de clases_**
 
