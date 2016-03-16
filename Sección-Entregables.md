@@ -7,6 +7,7 @@
 * [Diagrama de componentes] (#Diagrama de componentes)
 * [Diagrama de despliegue] (#diagrama-de-despliegue)
 * [Árbol de variabilidad] (#arbol-de-variabilidad)
+* [Propuesta de valor] (#propuesta-de-valor)
 
 ## **_Diagrama de clases_**
 
@@ -35,3 +36,7 @@
 ## **_Árbol de variabilidad_**
 
 ![](http://i66.tinypic.com/wji0jd.png)
+
+## **_Propuesta de valor_**
+
+En el siguiente link puede ver la presentación de la propuesta de valor.
