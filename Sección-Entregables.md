@@ -39,4 +39,4 @@
 
 ## **_Propuesta de valor_**
 
-En el siguiente link puede ver la presentación de la propuesta de valor.
+En el siguiente [link](https://drive.google.com/file/d/0B4_1D6POYd_YbmVWQklyYmIzcEE/view) puede ver la presentación de la propuesta de valor.
