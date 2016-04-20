@@ -19,7 +19,7 @@
 
 ## **_Casos de uso kernel y opcional_**
 
-![](http://saru.com.co/images/UC_EcotravelCo_Kernel_Optional.png)
+![](http://s2.subirimagenes.com/fotos/previo/thump_9566580casos-de-uso.png)
 
 ## **_Matriz de subsistemas_**
 
