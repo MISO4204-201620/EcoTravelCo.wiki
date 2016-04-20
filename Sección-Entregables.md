@@ -19,7 +19,7 @@
 
 ## **_Casos de uso kernel y opcional_**
 
-![](http://s2.subirimagenes.com/fotos/previo/thump_9566580casos-de-uso.png)
+![](http://i63.tinypic.com/24yvg38.png)
 
 ## **_Matriz de subsistemas_**
 
