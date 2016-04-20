@@ -11,7 +11,7 @@
 
 ## **_Diagrama de clases_**
 
-![](http://saru.com.co/images/ClassDiagram_EcoTravelCo.png)
+![](http://i65.tinypic.com/573io.png)
 
 ## **_Casos de uso_**
 
